@@ -2,7 +2,7 @@ const { URL } = require("node:url");
 
 // Creating a URL object
 const myUrl = new URL(
-  "https://example.com:3000/products?id=101&category=mobile"
+  "http://example.com:3000/products/abc?id=101&category=mobile" 
 );
 
 // Accessing URL properties
@@ -21,6 +21,7 @@ console.log("Category:", myUrl.searchParams.get("category"));
 
 // Updating an existing query parameter
 myUrl.searchParams.set("id", "202");
+myUrl.searchParams.set("category", "laptop");
 console.log("Updated URL:", myUrl.href);
 
 // Adding a new query parameter
